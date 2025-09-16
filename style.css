@@ -1,0 +1,329 @@
+body {
+    font-family: "roboto",sans-serif;
+    background: white;
+    margin: 0px;
+    padding: 0px;
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap:20px;
+    color: #1E3A8A;
+    background-color: #F3F4F6;
+    padding: 10px 20px;
+    border-bottom: 2px solid #9CA3AF;
+}
+
+header a {
+    text-decoration: none;
+    color: #1E3A8A;
+
+}
+
+header a:hover {
+    color: #2563eb; 
+}
+
+.headermonparcours {
+    margin-bottom: 10px;
+ }
+
+.blockheader {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 20px;
+    margin-right: 50px;
+    width: 900px;
+    height: 40px;
+    align-items: center;
+    padding-left: 50px;
+    border-left: solid 1px #9CA3AF;
+}
+
+.nom {
+    font-size: 50px;
+    display: flex;
+    gap: 10px;
+    width: 220PX;
+    height: 150px;
+    align-items: center;
+  
+}
+
+.presentation {
+    display: flex;
+    align-items: center;
+    color: #1E3A8A;
+    height: 40px;
+    
+
+}
+   
+
+.contact {
+    display: flex;
+    align-items: center;
+    color: #1E3A8A;
+    height: 40px;
+    border-left: solid 1px #9CA3AF;
+    padding-left: 50px;
+   
+}
+
+.projets {
+    display: flex;
+    align-items: center;
+    color: #1E3A8A;
+    height: 40px;
+    border-left: solid 1px #9CA3AF;
+    padding-left: 50px;
+
+}
+
+.competences {
+    display: flex;
+    align-items: center;
+    color: #1E3A8A;
+    height: 40px;
+    border-left: solid 1px #9CA3AF;
+    padding-left: 50px;
+   
+}
+
+.portrait {
+    display: block;
+    max-width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    aspect-ratio: 1/1;
+}
+.portrait:hover {
+opacity: 70%;
+}
+
+
+
+
+.texte1 {   
+    width: 500px;
+    line-height: 1.8;
+    font-size: 120%;
+    margin-left: 20px;
+    margin-top: 100px;
+    border-right: solid 2px #9CA3AF;
+    padding-right: 20px;
+    padding-bottom: 20px;
+}
+footer {
+    height: 100px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background-color: #F3F4F6 ;
+    }
+
+.footermonparcours {
+        height: 60px;
+        border-top: solid 1px #9CA3AF;
+        margin-top: 10px;
+}
+
+.linkedin {
+    width: 50px;
+    border-radius: 50%;
+    padding: 2px;
+}
+.linkedin:hover {
+    opacity: 70%;
+}
+.texte2 {
+    text-decoration: none;
+    margin-left: 10px;
+    color: #1E3A8A;
+}
+.texte2:hover {
+    opacity: 70%;
+}
+.block1 {
+    display: flex;
+    flex-direction: row;
+    border-bottom: solid 2px #9CA3AF;
+    padding-bottom: 40px;
+    padding-top: 5px;
+}
+.photodrone {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 10px;
+    margin: 0 auto;
+    height: 521px;
+    width: 941px;
+}
+.conteneur-photo {
+    position: relative;
+    overflow: hidden;
+}
+.photodrone img {
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+    display: block;
+    }
+.photohover {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5em;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.6);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+
+}
+.conteneur-photo:hover .photohover {
+  opacity: 1;
+}
+
+.photo1 .photo2 .photo3 .photo4 {
+    width: 100%;
+    display: block;
+    height: auto;
+}
+.formulaire {
+    display: flex;
+    flex-direction: column;
+    color:#1E3A8A;
+    margin: auto;
+    width: 50%;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    margin:auto;
+    width:50%;
+}
+input {
+    padding: 10px;
+    border: solid 1px #9CA3AF;
+    color:#2C2C2C;
+    border-radius: 10px;
+    
+}
+.textarea {
+    border-radius: 10px;
+}
+label {
+    display: block;
+    text-align: left;
+    margin: 5px;
+
+}
+h2 {
+    text-align: center;
+    color: #1E3A8A;
+    text-decoration: underline;
+    font-size: 1.4em;
+}
+#mon-parcours h2 {
+    display:inline-block;
+    margin: 20px auto;
+    color: #1E3A8A;
+    text-decoration: underline;
+    font-size: 1.4em;
+    border-left: solid 4px #3498db;
+    padding-left: 30px;
+}
+
+#contact {
+    text-align: center;
+}
+#contact h3 {
+    display:inline-block;
+    margin: 20px auto;
+    color: #1E3A8A;
+    text-decoration: underline;
+    font-size: 1.4em;
+    border-left: solid 4px #3498db;
+    padding-left: 30px;
+}
+#contact input:hover, textarea:hover {
+background: #eaf3ff;
+}
+
+.submit {
+    margin: 5px;
+    width: 30%;
+}
+.conteneurtexte  {
+    max-width: 1000px;
+    height: 920px;
+    margin: 0 auto;
+    width: 80%;
+    border:solid 2px #9CA3AF;
+    border-radius:3%;
+    padding: 20px;
+    color:#2C2C2C;
+    background-color: #EAEAEA;
+    line-height: 2;
+}
+
+ .texte3 {
+    margin-top: 30px;
+ }
+
+
+#pagecompetences {
+max-width: 900px;
+margin: 50px auto;
+padding: 20px;
+line-height: 1.6;
+}
+
+#pagecompetences h2 {
+text-align: center;
+font-size: 2em;
+margin-bottom: 40px;
+color: #1E3A8A;
+}
+
+#pagecompetences h3 {
+font-size: 1.4em;
+margin-top: 30px;
+margin-bottom: 15px;
+color: #1E3A8A;
+border-left: 4px solid #3498db;
+padding-left: 10px;
+}
+
+#pagecompetences ul {
+list-style: none; 
+padding-left: 0;
+}
+
+#pagecompetences li {
+background: #f8f9fa;
+margin-bottom: 10px;
+padding: 10px 15px;
+border-radius: 5px;
+}
+
+#pagecompetences li:hover {
+background: #eaf3ff;
+}
+
+#pagecompetences strong {
+color: #2980b9;
+}
